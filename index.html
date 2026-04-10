@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Murlidhar Jewellers | Portfolio Piece</title>
+    <style>
+        /* 1. PROFESSIONAL DEFAULTS */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: 'Garamond', serif; /* Classic high-end look */
+            background-color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* 2. THE BRAND HEADER (Your Flexbox Mastery) */
+        .brand-header {
+            width: 100%;
+            height: 80px;
+            background: #fff;
+            color: #1a5d1a; 
+            display: flex;
+            align-items: center;    
+            justify-content: center; 
+            font-size: 28px;
+            letter-spacing: 4px;
+            font-weight: bold;
+            border-bottom: 3px solid #D4AF37;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        /* 3. COLLECTION GALLERY (Flexbox Grid) */
+        .section-title {
+            text-align: center;
+            padding: 40px 0 20px;
+            color: #D4AF37;
+            text-transform: uppercase;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap; /* Essential for laptop screens */
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .item-card {
+            flex: 1;
+            min-width: 280px; /* Ensures 3-4 cards on laptop, 1 on phone */
+            max-width: 350px;
+            background: #fdfdfd;
+            border: 1px solid #eee;
+            padding: 15px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .item-card:hover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+
+        .item-image {
+            width: 100%;
+            height: 250px;
+            background: #f0f0f0; /* Placeholder for product images */
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ccc;
+        }
+
+        /* 4. THE FOOTER (Contact Info) */
+        .footer {
+            background: #111;
+            color: #fff;
+            padding: 50px 20px;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .contact-box {
+            border: 1px border #333;
+            display: inline-block;
+            padding: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 25px;
+            background: #D4AF37;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="brand-header">
+        MURLIDHAR JEWELLERS
+    </header>
+
+    <h2 class="section-title">Our Signature Collection</h2>
+
+    <div class="gallery">
+        <div class="item-card">
+            <div class="item-image">Gold Necklace</div>
+            <h3>Antique Gold Set</h3>
+            <p>22K Pure Hallmark Gold</p>
+        </div>
+
+        <div class="item-card">
+            <div class="item-image">Diamond Ring</div>
+            <h3>Solitaire Collection</h3>
+            <p>Certified VVS Diamonds</p>
+        </div>
+
+        <div class="item-card">
+            <div class="item-image">Bangles</div>
+            <h3>Bridal Bangles</h3>
+            <p>Traditional Rajasthani Design</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <h3>Contact Us</h3>
+        <p>Call: <a href="tel:+919173344980" style="color:#D4AF37;">+91 9173344980</a></p>
+        <p>Email: <a href="mailto:m.j.shah@gmail.com" style="color:#D4AF37;">m.j.shah@gmail.com</a></p>
+        <br>
+        <a href="https://wa.me/919173344980" class="btn">Chat on WhatsApp</a>
+    </footer>
+
+</body>
+</html>
